@@ -204,6 +204,10 @@
     enable = true;
   };
 
+  nixpkgs.config.permittedInsecurePackages = [
+     "electron-39.8.10"
+  ];
+
   # Adicione as bibliotecas ao sistema
   environment.systemPackages = with pkgs; [
     ppp
