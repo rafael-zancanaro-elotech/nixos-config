@@ -31,6 +31,8 @@
   # Enable networking
   networking.networkmanager.enable = true;
 
+  virtualisation.docker.enable = true;
+
   # Set your time zone.
   time.timeZone = "America/Sao_Paulo";
 
@@ -95,6 +97,7 @@
       "networkmanager"
       "wheel"
       "ppp"
+      "docker"
     ];
     packages = with pkgs; [
       #  thunderbird
@@ -204,9 +207,6 @@
     enable = true;
   };
 
-  nixpkgs.config.permittedInsecurePackages = [
-     "electron-39.8.10"
-  ];
 
   # Adicione as bibliotecas ao sistema
   environment.systemPackages = with pkgs; [
