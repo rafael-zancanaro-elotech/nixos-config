@@ -159,6 +159,15 @@
 
   networking.extraHosts = ''
     127.0.0.1       angulo.localnet.qa.elotech.com.br
+    127.0.0.1       local.elotech.localnet
+    127.0.0.1       clienteqa.elotech.localnet
+    127.0.0.1       cliente3.elotech.localnet
+    127.0.0.1       cliente5.elotech.localnet
+    127.0.0.1       cliente6.elotech.localnet
+    127.0.0.1       cliente7.elotech.localnet
+    127.0.0.1       elotech.elotech.localnet
+    127.0.0.1       console.elotech.localnet
+    127.0.0.1       oxyweek.elotech.localnet
     127.0.0.1       ibipora.localnet.qa.elotech.com.br
     127.0.0.1       angulo.localnet.dev.elotech.com.br
     127.0.0.1       unico.localnet.dev.elotech.com.br
