@@ -6,6 +6,7 @@
 let
   codingTools = with pkgs; [
     codex
+    claude-code
     devenv
   ];
   codexStuff = with pkgs; [
