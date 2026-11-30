@@ -11,5 +11,6 @@
     appimage-run
     todoist-electron
     logseq
+    google-chrome
   ];
 }
